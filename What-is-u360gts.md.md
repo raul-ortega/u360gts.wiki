@@ -1,6 +1,6 @@
 u360gts is a complete software and hardware antenna tracker solution for Drones (UAVs, RPAs proffesionals and FPV hobbyiests). We try to make it as unniversal as possible in terms of being compatible with the most popular flight controller, radio and video systems. It is the perfect option if you need to track differenet aircrafts with different telemetry protocol systems. Firmware and hardware desing have been developed by bembers of the spanigh FPV community and it is FREE for you.
 
-** History **
+**History**
 
 This project was born as **amv-open360tracker**, forked from the original project open360tracker developed by Samuel Brucksch. The firmware was originally designed to be run on Atmega328p and and Atmega2560 (8-bit AVR Microcontrollers used with Arduino) and was intended to be flashed on the popular flight controllers Cruise SE, as well as Arduino UNO, Nano and Mega using external IMU. The main idea was to build a DIY antenna tracker system by reusing those old flight controllers and andelectronics we had left inside that box...
 
