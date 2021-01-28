@@ -1,1 +1,1 @@
-* [Projet documentation](https://github.com/raul-ortega/u360gts/blob/master/docs/README.md)
+Please, browse to [projet documentation](https://github.com/raul-ortega/u360gts/blob/master/docs/README.md). 
