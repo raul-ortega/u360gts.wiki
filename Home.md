@@ -1,2 +1,1 @@
-* [Español (Spanish)](http://www.u360gts.com/wiki_es.html)
-* [Inglés (English )](http://www.u360gts.com/wiki_en.html)
+* [Projet documentation](https://github.com/raul-ortega/u360gts/blob/master/docs/README.md)
